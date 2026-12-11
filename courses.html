@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusSync | My Courses</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar navigation -->
+    <aside class="sidebar">
+        <h2 class="brand">CampusSync<span>.</span></h2>
+
+        <p class="menu-label">MENU</p>
+
+        <a href="index.html" class="nav-link">🏠 Dashboard</a>
+        <a href="calendar.html" class="nav-link">📅 Calendar & Tasks</a>
+        <a href="courses.html" class="nav-link active">📚 My Courses</a>
+
+        <div class="sidebar-bottom">
+            <p>Stay organized.</p>
+            <small>Your campus life, simplified.</small>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="text-muted mb-1">ACADEMIC ORGANIZER</p>
+                <h1>My Courses 📚</h1>
+                <p class="text-muted">Manage your classes and course materials.</p>
+            </div>
+            <div class="profile">ER</div>
+        </header>
+
+        <!-- Course overview -->
+        <section class="row g-4 mb-4">
+
+            <div class="col-md-6">
+                <div class="content-card course-card">
+                    <span class="course-icon">💻</span>
+                    <h3>Web Development</h3>
+                    <p>Computer Science</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar" style="width: 75%"></div>
+                    </div>
+                    <small>75% Course Progress</small>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="content-card course-card">
+                    <span class="course-icon">📊</span>
+                    <h3>Economics</h3>
+                    <p>Business & Economics</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width: 60%"></div>
+                    </div>
+                    <small>60% Course Progress</small>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="content-card course-card">
+                    <span class="course-icon">🐍</span>
+                    <h3>Python Programming</h3>
+                    <p>Computer Science</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-info" style="width: 85%"></div>
+                    </div>
+                    <small>85% Course Progress</small>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="content-card course-card">
+                    <span class="course-icon">🧮</span>
+                    <h3>Mathematics</h3>
+                    <p>General Education</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-warning" style="width: 45%"></div>
+                    </div>
+                    <small>45% Course Progress</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Syllabus upload -->
+        <section class="content-card">
+            <h3>Upload Your Syllabus</h3>
+            <p class="text-muted">
+                Upload your course syllabus to keep your academic materials organized.
+            </p>
+
+            <form id="syllabusForm">
+                <div class="mb-3">
+                    <label for="syllabusFile" class="form-label">
+                        Select a syllabus document
+                    </label>
+
+                    <input
+                        type="file"
+                        class="form-control"
+                        id="syllabusFile"
+                        accept=".pdf,.doc,.docx"
+                    >
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Upload Document
+                </button>
+            </form>
+
+            <p id="uploadMessage" class="mt-3 text-success"></p>
+        </section>
+
+        <!-- Course resources -->
+        <section class="content-card mt-4">
+            <h3>Academic Resources</h3>
+            <p>Keep your learning materials organized in one place.</p>
+
+            <ul class="list-group">
+                <li class="list-group-item">📄 Web Development Study Guide</li>
+                <li class="list-group-item">📄 Python Programming Notes</li>
+                <li class="list-group-item">📄 Economics Course Outline</li>
+            </ul>
+        </section>
+
+    </main>
+</div>
+
+<!-- JavaScript -->
+<script src="js/script.js"></script>
+</body>
+</html>
