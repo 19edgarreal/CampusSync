@@ -1,0 +1,132 @@
+
+# CampusSync
+
+## Project Description
+
+CampusSync is a student organization web application designed to help college students manage their academic responsibilities and campus activities in one place.
+
+The main goal of this project is to make student life easier by providing a simple and organized platform where students can keep track of their assignments, courses, and academic resources.
+
+## Project Purpose
+
+College students often have to balance multiple classes, assignments, deadlines, and activities. CampusSync provides a central dashboard to help students stay organized and manage their time more effectively.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- JSONPlaceholder API
+- Git and GitHub
+
+## Main Features
+
+### 1. Dashboard
+
+The dashboard provides an overview of student activities, including:
+
+- Active courses.
+- Pending tasks.
+- Upcoming campus events.
+- Quick navigation to other sections.
+
+### 2. Calendar and Tasks
+
+The calendar and task management page allows students to:
+
+- View a monthly calendar.
+- Add new assignments.
+- Mark tasks as completed.
+- Delete tasks.
+- Save tasks using browser local storage.
+- Retrieve example tasks from an external API.
+
+### 3. My Courses
+
+The courses page provides:
+
+- An overview of academic courses.
+- Visual course progress indicators.
+- A syllabus file selection form.
+- A section for academic resources.
+
+The syllabus form validates selected PDF, DOC, and DOCX files. File storage on a server is not currently implemented.
+
+### 4. External API Integration
+
+CampusSync uses the JSONPlaceholder API to retrieve example task information.
+
+API endpoint:
+
+https://jsonplaceholder.typicode.com/todos
+
+The application displays data retrieved from this external service using JavaScript and the Fetch API.
+
+## Project Structure
+
+```text
+CampusSync/
+│
+├── index.html
+├── calendar.html
+├── courses.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── script.js
+```
+
+## How to Run the Project
+
+1. Download or clone the project repository.
+2. Open the project folder in Visual Studio Code.
+3. Make sure all HTML, CSS, and JavaScript files are in their correct folders.
+4. Open `index.html` using the Live Server extension.
+5. Navigate through the Dashboard, Calendar & Tasks, and My Courses pages.
+
+An internet connection is required for Bootstrap CDN resources and the external API.
+
+## Deployment
+
+The project can be deployed using GitHub Pages.
+
+To deploy:
+
+1. Push the project files to a GitHub repository.
+2. Open the repository settings.
+3. Select **Pages**.
+4. Choose the `main` branch and the root folder.
+5. Save the configuration.
+6. Open the published GitHub Pages URL.
+
+## Accessibility and Responsive Design
+
+CampusSync includes:
+
+- Semantic HTML elements.
+- Accessible labels and descriptions.
+- Alternative descriptions for interface elements where appropriate.
+- Responsive layouts using CSS media queries.
+- Bootstrap grid and responsive components.
+- Keyboard focus styling.
+
+## Future Improvements
+
+Some possible improvements for future versions include:
+
+- Adding student login and registration.
+- Connecting the application to a real database.
+- Implementing permanent file uploads for syllabi.
+- Adding real campus events through an external API.
+- Allowing students to create and manage multiple semesters.
+- Improving the calendar with event scheduling.
+
+## Author
+
+Developed as a college web development project.
+
+**Project Name:** CampusSync
